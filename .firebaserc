@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "default": "eventora-dev",
+    "dev": "eventora-dev",
+    "prod": "eventora-prod"
+  }
+}

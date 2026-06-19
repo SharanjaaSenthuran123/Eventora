@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Event — Eventora</title>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/themes/light.css">
+  <link rel="stylesheet" href="/css/themes/dark.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/layouts.css">
+  <link rel="stylesheet" href="/events/css/events.css">
+  <script type="module" src="/js/core/theme.js"></script>
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <main class="events-page">
+    <div class="container">
+      <div class="card admin-form-card">
+        <h1 class="admin-form-card__title">Create Event</h1>
+        <p class="admin-form-card__subtitle">Add a new university event for students to discover and register.</p>
+
+        <form id="create-event-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="title">Title</label>
+            <input class="form-input" type="text" id="title" name="title" required placeholder="Campus Tech Talk">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="description">Description</label>
+            <textarea class="form-input" id="description" name="description" rows="4" required placeholder="Describe the event…"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="date">Date</label>
+            <input class="form-input" type="date" id="date" name="date" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="capacity">Capacity</label>
+            <input class="form-input" type="number" id="capacity" name="capacity" min="1" required placeholder="50">
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block" id="submit-btn">Create Event</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="/events/js/admin.page.js"></script>
+</body>
+</html>

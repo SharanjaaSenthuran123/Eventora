@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificate — Eventora</title>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/themes/light.css">
+  <link rel="stylesheet" href="/css/themes/dark.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/layouts.css">
+  <script type="module" src="/js/core/theme.js"></script>
+</head>
+<body>
+  <div id="navbar-root"></div>
+  <main class="auth-layout">
+    <article id="cert-content" class="card certificate">
+      <h1 class="certificate__title">Certificate of Attendance</h1>
+      <p class="certificate__subtitle">Eventora State University hereby certifies that</p>
+      <p id="cert-name" class="certificate__name"></p>
+      <p>successfully attended</p>
+      <p id="cert-event" class="certificate__event"></p>
+      <p id="cert-date" class="text-muted"></p>
+      <p class="form-hint">This certificate verifies in-person attendance recorded via QR check-in at the event venue.</p>
+      <button type="button" id="download-pdf" class="btn btn--primary">Download PDF</button>
+    </article>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js"></script>
+  <script type="module" src="/js/pages/student-certificate.page.js"></script>
+</body>
+</html>

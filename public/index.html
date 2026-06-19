@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eventora — The official event platform for Eventora State University. Discover campus events, register with seat limits, and manage tickets with QR check-in.">
+  <meta name="theme-color" content="#6366f1">
+  <link rel="manifest" href="/manifest.json">
+  <title>Eventora — Smart University Event Management</title>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/themes/light.css">
+  <link rel="stylesheet" href="/css/themes/dark.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/layouts.css">
+  <link rel="stylesheet" href="/events/css/events.css">
+  <script type="module" src="/js/core/theme.js"></script>
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="hero__badge">Eventora State University</span>
+        <h1 class="hero__title">Every campus moment, one platform</h1>
+        <p class="hero__subtitle">
+          From hackathons to career fairs — discover events, reserve your seat, get a QR ticket, and never miss what matters. Trusted by 12,000+ students, faculty, and organizers across ESU.
+        </p>
+        <div class="hero__actions">
+          <a href="/events/index.html" class="btn btn--primary btn--lg">Browse events</a>
+          <a href="/auth/register.html" class="btn btn--secondary btn--lg">Create student account</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip-section">
+      <div class="container">
+        <div id="stats-strip" class="stats-strip" aria-label="Platform statistics"></div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <h2 class="section-title">Upcoming events</h2>
+        <p class="text-muted text-center" style="margin-bottom:var(--space-6)">Discover campus events, workshops, and activities — register before seats fill up.</p>
+        
+        <!-- Search and Filters -->
+        <div class="events-toolbar">
+          <div class="events-search">
+            <input type="search" id="event-search" class="form-input" placeholder="Search events by title, description, or venue..." aria-label="Search events">
+          </div>
+          <div class="category-filters" id="category-filters" role="group" aria-label="Filter by category">
+            <button type="button" class="category-filter category-filter--active" data-category="all">All</button>
+          </div>
+        </div>
+        
+        <div id="featured-events" class="events-grid"></div>
+        <p class="text-center" style="margin-top:var(--space-6)">
+          <a href="/events/index.html" class="btn btn--secondary">View all events</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <h2 class="section-title">Why Eventora?</h2>
+        <div class="features__grid">
+          <article class="card feature-card">
+            <div class="feature-card__icon">🎫</div>
+            <h3 class="feature-card__title">Smart Registration</h3>
+            <p class="feature-card__text">Real-time seat tracking, automatic waitlists, and duplicate-registration protection — no more oversubscribed Google Forms.</p>
+          </article>
+          <article class="card feature-card">
+            <div class="feature-card__icon">📱</div>
+            <h3 class="feature-card__title">QR Tickets</h3>
+            <p class="feature-card__text">Instant digital tickets with scannable QR codes. Organizers check attendees in seconds from any phone or tablet.</p>
+          </article>
+          <article class="card feature-card">
+            <div class="feature-card__icon">📊</div>
+            <h3 class="feature-card__title">Live Analytics</h3>
+            <p class="feature-card__text">Organizer dashboards show registration trends, attendance rates, and department participation at a glance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <h2 class="section-title">What students say</h2>
+        <div class="features__grid">
+          <blockquote class="card feature-card">
+            <p class="feature-card__text">"I registered for the AI Hackathon in under a minute and got my QR ticket instantly. No more waiting for confirmation emails."</p>
+            <footer class="form-hint" style="margin-top:var(--space-3)">— Sam P., Computer Science '26</footer>
+          </blockquote>
+          <blockquote class="card feature-card">
+            <p class="feature-card__text">"The waitlist actually works — I got promoted when a spot opened and received a notification right away."</p>
+            <footer class="form-hint" style="margin-top:var(--space-3)">— Maya J., Business Administration '25</footer>
+          </blockquote>
+          <blockquote class="card feature-card">
+            <p class="feature-card__text">"As an organizer, scanning QR codes at check-in cut our line wait from 20 minutes to under two."</p>
+            <footer class="form-hint" style="margin-top:var(--space-3)">— Olivia C., CS Events Coordinator</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">&copy; 2026 Eventora · Eventora State University · 1200 University Drive, Springfield, ES 02115</p>
+      <p class="footer__text form-hint">Campus IT Helpdesk: (555) 234-0000 · events@esu.edu · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="/js/pages/home.page.js"></script>
+  <script type="module">
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js').catch(() => {});
+    }
+  </script>
+</body>
+</html>

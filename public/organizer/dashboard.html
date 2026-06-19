@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organizer Dashboard — Eventora</title>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/themes/light.css">
+  <link rel="stylesheet" href="/css/themes/dark.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/layouts.css">
+  <script type="module" src="/js/core/theme.js"></script>
+</head>
+<body>
+  <div id="navbar-root"></div>
+  <main class="portal">
+    <div class="container">
+      <header class="portal__header">
+        <h1 class="portal__title">Organizer Dashboard</h1>
+        <p class="portal__subtitle">Welcome, <span id="portal-user-name">…</span> — manage your events, track registrations, and run check-in.</p>
+      </header>
+      <div class="kpi-grid">
+        <article class="card kpi-card"><span class="kpi-card__num" id="stat-events">0</span><span class="kpi-card__lbl">Events you manage</span></article>
+        <article class="card kpi-card"><span class="kpi-card__num" id="stat-registrations">0</span><span class="kpi-card__lbl">Total registrations</span></article>
+        <article class="card kpi-card"><span class="kpi-card__num" id="stat-waitlist">0</span><span class="kpi-card__lbl">Students on waitlists</span></article>
+      </div>
+      <section class="card">
+        <h2>Your events</h2>
+        <p class="form-hint" style="margin-bottom:var(--space-4)">Published and draft events — click a title to manage attendees or open check-in.</p>
+        <ul id="events-list" class="list"></ul>
+        <a href="/organizer/create.html" class="btn btn--primary">Create event</a>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="/js/pages/organizer-dashboard.page.js"></script>
+</body>
+</html>

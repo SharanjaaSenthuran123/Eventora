@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create account — Eventora</title>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/themes/light.css">
+  <link rel="stylesheet" href="/css/themes/dark.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/layouts.css">
+  <script type="module" src="/js/core/theme.js"></script>
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <main class="auth-layout">
+    <div class="auth-card card">
+      <div class="auth-card__header">
+        <h1 class="auth-card__title">Create your account</h1>
+        <p>Join Eventora with your <code>@esu.edu</code> email to register for campus events, save favorites, and receive QR tickets.</p>
+      </div>
+
+      <form id="register-form" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="displayName">Full name</label>
+          <input class="form-input" type="text" id="displayName" name="displayName" autocomplete="name" required placeholder="Alex Johnson">
+          <span class="form-error" id="displayName-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="studentId">Student ID</label>
+          <input class="form-input" type="text" id="studentId" name="studentId" autocomplete="off" required placeholder="e.g., 2024001234" pattern="[0-9]{10}">
+          <span class="form-error" id="studentId-error"></span>
+          <p class="form-hint">Enter your 10-digit university student ID.</p>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">Email</label>
+          <input class="form-input" type="email" id="email" name="email" autocomplete="email" required placeholder="you@esu.edu">
+          <span class="form-error" id="email-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="phone">Phone number</label>
+          <input class="form-input" type="tel" id="phone" name="phone" autocomplete="tel" required placeholder="(555) 123-4567" pattern="[0-9\-\(\)\s]+">
+          <span class="form-error" id="phone-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="department">Department</label>
+          <select class="form-select" id="department" name="department" required>
+            <option value="" disabled selected>Select your academic department</option>
+          </select>
+          <span class="form-error" id="department-error"></span>
+          <p class="form-hint">Used to personalize event recommendations and department analytics.</p>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="academicYear">Academic year</label>
+          <select class="form-select" id="academicYear" name="academicYear" required>
+            <option value="" disabled selected>Select your academic year</option>
+            <option value="freshman">Freshman (1st Year)</option>
+            <option value="sophomore">Sophomore (2nd Year)</option>
+            <option value="junior">Junior (3rd Year)</option>
+            <option value="senior">Senior (4th Year)</option>
+            <option value="graduate">Graduate Student</option>
+            <option value="faculty">Faculty/Staff</option>
+          </select>
+          <span class="form-error" id="academicYear-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="password">Password</label>
+          <input class="form-input" type="password" id="password" name="password" autocomplete="new-password" required minlength="6" placeholder="At least 6 characters">
+          <span class="form-error" id="password-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="confirmPassword">Confirm password</label>
+          <input class="form-input" type="password" id="confirmPassword" name="confirmPassword" autocomplete="new-password" required placeholder="••••••••">
+          <span class="form-error" id="confirmPassword-error"></span>
+        </div>
+        <button type="submit" class="btn btn--primary btn--block" id="register-submit">Create account</button>
+      </form>
+
+      <p class="auth-card__footer form-hint">
+        By creating an account you agree to the Eventora Terms of Service and ESU Student Data Privacy Policy. You will receive event-related notifications — manage preferences in your profile.
+      </p>
+      <p class="auth-card__footer">
+        Already have an account? <a href="/auth/login.html">Sign in</a>
+      </p>
+    </div>
+  </main>
+
+  <script type="module" src="/js/pages/auth-register.page.js"></script>
+</body>
+</html>

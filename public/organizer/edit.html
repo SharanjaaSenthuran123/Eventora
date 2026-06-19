@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Event — Eventora</title>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/themes/light.css">
+  <link rel="stylesheet" href="/css/themes/dark.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/layouts.css">
+  <script type="module" src="/js/core/theme.js"></script>
+</head>
+<body>
+  <div id="navbar-root"></div>
+  <main class="auth-layout">
+    <div class="auth-card card admin-form-card">
+      <div class="portal__header--row">
+        <div>
+          <h1>Edit event</h1>
+          <p class="form-hint">Update event details below. Unpublished changes are saved as drafts until you toggle publish.</p>
+        </div>
+        <button type="button" id="toggle-publish" class="btn btn--secondary btn--sm">Toggle publish</button>
+      </div>
+      <form id="event-form" novalidate>
+        <div class="form-group"><label class="form-label" for="title">Event title</label><input class="form-input" id="title" name="title" required placeholder="e.g. Robotics Showcase"></div>
+        <div class="form-group"><label class="form-label" for="description">Full description</label><textarea class="form-input" id="description" name="description" rows="4" required placeholder="Update the event description, agenda, and attendee instructions…"></textarea></div>
+        <div class="form-group"><label class="form-label" for="categoryId">Category</label><select class="form-select" id="categoryId" name="categoryId" required></select></div>
+        <div class="form-group"><label class="form-label" for="departmentId">Hosting department</label><select class="form-select" id="departmentId" name="departmentId" required></select></div>
+        <div class="form-group"><label class="form-label" for="venueName">Venue name</label><input class="form-input" id="venueName" name="venueName" placeholder="e.g. Engineering Atrium"></div>
+        <div class="form-group"><label class="form-label" for="venueBuilding">Building</label><input class="form-input" id="venueBuilding" name="venueBuilding" placeholder="e.g. Engineering Hall"></div>
+        <div class="form-group"><label class="form-label" for="startAt">Start date &amp; time</label><input class="form-input" type="datetime-local" id="startAt" name="startAt" required></div>
+        <div class="form-group"><label class="form-label" for="endAt">End date &amp; time</label><input class="form-input" type="datetime-local" id="endAt" name="endAt" required></div>
+        <div class="form-group"><label class="form-label" for="capacity">Seat capacity</label><input class="form-input" type="number" id="capacity" name="capacity" min="1" required><p class="form-hint">Lowering capacity below current registrations will not remove existing attendees.</p></div>
+        <div class="form-group"><label class="form-label" for="coverImageUrl">Cover image URL</label><input class="form-input" id="coverImageUrl" name="coverImageUrl" placeholder="https://images.unsplash.com/…"></div>
+        <div class="form-group"><label class="form-label" for="tags">Tags (comma-separated)</label><input class="form-input" id="tags" name="tags" placeholder="robotics, engineering, demo-day"></div>
+        <label class="form-check"><input type="checkbox" id="waitlistEnabled" name="waitlistEnabled"> Enable waitlist when full</label>
+        <label class="form-check"><input type="checkbox" id="isPublished" name="isPublished"> Published (visible in catalog)</label>
+        <button type="submit" class="btn btn--primary btn--block">Save changes</button>
+      </form>
+    </div>
+  </main>
+  <script type="module" src="/js/pages/organizer-edit.page.js"></script>
+</body>
+</html>

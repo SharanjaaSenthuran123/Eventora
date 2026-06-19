@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Eventora</title>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/themes/light.css">
+  <link rel="stylesheet" href="/css/themes/dark.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/layouts.css">
+  <script type="module" src="/js/core/theme.js"></script>
+</head>
+<body>
+  <div id="navbar-root"></div>
+  <main class="portal">
+    <div class="container container--md">
+      <div class="features__grid" style="align-items:start">
+        <div class="auth-card card">
+          <h1>Contact us</h1>
+          <p class="text-muted">Questions about events, registration, or becoming an organizer? Send us a message and we'll respond within one business day.</p>
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="name">Full name</label>
+              <input class="form-input" id="name" name="name" required placeholder="Alex Johnson">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">University email</label>
+              <input class="form-input" type="email" id="email" name="email" required placeholder="you@esu.edu">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-input" id="message" name="message" rows="4" required placeholder="How can we help you?"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">Send message</button>
+          </form>
+        </div>
+
+        <aside class="card">
+          <h2>Campus office</h2>
+          <address style="font-style:normal;line-height:1.7">
+            <strong>Eventora Support — Campus IT</strong><br>
+            Student Union, Room 140<br>
+            1200 University Drive<br>
+            Springfield, ES 02115
+          </address>
+          <p style="margin-top:var(--space-4)"><strong>Phone:</strong> <a href="tel:+15552340000">(555) 234-0000</a></p>
+          <p><strong>Email:</strong> <a href="mailto:events@esu.edu">events@esu.edu</a></p>
+          <p><strong>Office hours:</strong> Monday–Friday, 9:00 AM – 5:00 PM ET</p>
+          <p class="form-hint" style="margin-top:var(--space-4)">Walk-in support available during office hours. For urgent check-in issues during live events, contact the on-duty organizer listed on the event detail page.</p>
+
+          <h2 style="margin-top:var(--space-6)">Find us on campus</h2>
+          <p class="text-muted">Located on the second floor of the Student Union, across from Career Services. Enter through the main quad entrance and take the stairs to Level 2 — Room 140 is on the right.</p>
+          <p class="form-hint">Interactive campus map: <em>map.esu.edu/student-union</em> (placeholder)</p>
+
+          <h2 style="margin-top:var(--space-6)">Frequently asked questions</h2>
+          <dl>
+            <dt><strong>How do I register for an event?</strong></dt>
+            <dd style="margin-bottom:var(--space-3)">Sign in with your <code>@esu.edu</code> email, browse the event catalog, and click Register. You'll receive a QR ticket instantly if seats are available.</dd>
+            <dt><strong>What happens if an event is full?</strong></dt>
+            <dd style="margin-bottom:var(--space-3)">Join the waitlist — you'll be automatically promoted and notified when a seat opens.</dd>
+            <dt><strong>How do I become an event organizer?</strong></dt>
+            <dd style="margin-bottom:var(--space-3)">Faculty and staff can request organizer access through Campus IT. Student org leaders should contact the Office of Student Life.</dd>
+            <dt><strong>Where is my ticket?</strong></dt>
+            <dd>After registering, go to <strong>Student Portal → My Tickets</strong> to view and download your QR code.</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="/js/pages/contact.page.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard — Eventora</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/themes/light.css">
+  <link rel="stylesheet" href="/css/themes/dark.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/layouts.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <script type="module" src="/js/core/theme.js"></script>
+</head>
+<body>
+  <div id="navbar-root"></div>
+  <main class="portal">
+    <div class="container">
+      <header class="portal__header portal__header--row">
+        <div>
+          <h1 class="portal__title">Student Dashboard</h1>
+          <p class="portal__subtitle">Welcome back, <span id="portal-user-name">…</span> — here's your event activity at Eventora State University.</p>
+        </div>
+        <div class="page-header__actions">
+          <a href="/events/index.html" class="btn btn--primary">Browse Events</a>
+          <a href="/student/tickets.html" class="btn btn--secondary">My Tickets</a>
+        </div>
+      </header>
+      <div class="kpi-grid" aria-live="polite">
+        <article class="card kpi-card"><span class="kpi-card__value" id="stat-upcoming">0</span><span class="kpi-card__label">Upcoming events</span></article>
+        <article class="card kpi-card"><span class="kpi-card__value" id="stat-tickets">0</span><span class="kpi-card__label">Active QR tickets</span></article>
+        <article class="card kpi-card"><span class="kpi-card__value" id="stat-attended">0</span><span class="kpi-card__label">Events attended</span></article>
+      </div>
+      <section class="card">
+        <h2 class="form-section__title">Your upcoming registrations</h2>
+        <p class="form-hint" style="margin-bottom:var(--space-4)">Confirmed and waitlisted events — tap an event to view details or access your ticket.</p>
+        <ul id="upcoming-list" class="list" style="list-style:none;padding:0"></ul>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="/js/pages/student-dashboard.page.js"></script>
+</body>
+</html>

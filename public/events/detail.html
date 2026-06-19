@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Details — Eventora</title>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/themes/light.css">
+  <link rel="stylesheet" href="/css/themes/dark.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/layouts.css">
+  <link rel="stylesheet" href="/events/css/events.css">
+  <script type="module" src="/js/core/theme.js"></script>
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <main class="events-page">
+    <div class="container">
+      <div id="event-loading" class="event-state">
+        <span class="spinner" aria-hidden="true"></span>
+        <p>Loading event…</p>
+      </div>
+
+      <section id="event-not-found" class="card event-state" hidden>
+        <h1 class="event-state__title">Event not found</h1>
+        <p>This event may be unpublished or the link is invalid.</p>
+        <a href="/events/index.html" class="btn btn--primary">Back to Events</a>
+      </section>
+
+      <article id="event-detail" class="card event-detail" hidden>
+        <a href="/events/index.html" class="btn btn--ghost btn--sm">← Back to Events</a>
+        <img id="event-cover" class="event-detail__cover" hidden alt="" loading="lazy" width="720" height="320">
+
+        <h1 id="event-title" class="events-page__title"></h1>
+        <div id="seat-badge-mount"></div>
+
+        <div id="countdown" class="event-detail__countdown" aria-label="Countdown to event"></div>
+
+        <dl class="event-detail__meta">
+          <div class="event-detail__meta-item">
+            <dt class="event-detail__meta-label">When</dt>
+            <dd id="event-datetime" class="event-detail__meta-value"></dd>
+          </div>
+          <div class="event-detail__meta-item">
+            <dt class="event-detail__meta-label">Venue</dt>
+            <dd id="event-venue" class="event-detail__meta-value"></dd>
+          </div>
+          <div class="event-detail__meta-item">
+            <dt class="event-detail__meta-label">Room</dt>
+            <dd id="event-room" class="event-detail__meta-value"></dd>
+          </div>
+          <div class="event-detail__meta-item">
+            <dt class="event-detail__meta-label">Category</dt>
+            <dd id="event-category" class="event-detail__meta-value"></dd>
+          </div>
+          <div class="event-detail__meta-item">
+            <dt class="event-detail__meta-label">Department</dt>
+            <dd id="event-department" class="event-detail__meta-value"></dd>
+          </div>
+          <div class="event-detail__meta-item">
+            <dt class="event-detail__meta-label">Capacity</dt>
+            <dd id="event-capacity" class="event-detail__meta-value"></dd>
+          </div>
+        </dl>
+
+        <p id="event-description" class="event-detail__description"></p>
+
+        <div id="event-extra" class="event-detail__extra"></div>
+
+        <div class="event-detail__actions">
+          <button type="button" id="register-btn" class="btn btn--primary btn--lg">Register</button>
+          <button type="button" id="cancel-btn" class="btn btn--secondary btn--lg" hidden>Cancel</button>
+          <button type="button" id="fav-btn" class="btn btn--ghost btn--lg" hidden>♡ Favorite</button>
+        </div>
+
+        <div id="registration-success" class="registration-success" hidden></div>
+      </article>
+    </div>
+  </main>
+
+  <script type="module" src="/js/pages/event-detail.page.js"></script>
+</body>
+</html>
